@@ -7,6 +7,21 @@ permalink: /industry-engagement/
 <div class="about-timeline">
 
   <div class="timeline-item">
+    <div class="timeline-date">NOV 28 2026</div>
+    <div class="timeline-content">
+      <div class="timeline-card-body">
+        <img class="timeline-image"
+             src="{{ '/assets/img/cim.png' | relative_url }}"
+             alt="Cyber In Motion">
+        <div class="timeline-details">
+          <div class="timeline-location">📍 Brisbane, QLD</div>
+          <h3>Cyber In Motion End Games Volunteer</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="timeline-item">
     <div class="timeline-date">NOV 25 2026</div>
     <div class="timeline-content">
       <div class="timeline-card-body">
