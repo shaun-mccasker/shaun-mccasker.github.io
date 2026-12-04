@@ -5,31 +5,38 @@ permalink: /projects/
 
 <h1>Personal Projects</h1>
 
-A collection of Personal Projects
+<p>A collection of personal projects, experiments and things I've enjoyed building.</p>
 
-<div class="writeup-grid">
+<div class="project-list">
 
-  {% assign projects = site.projects | sort: "date" | reverse %}
+  {% assign projects = site.projects | sort: "project_date" | reverse %}
 
   {% for project in projects %}
 
-    <a href="{{ project.url | relative_url }}" class="writeup-card">
+    <div class="project-row {% cycle 'image-left', 'image-right' %}">
 
-      <div class="writeup-meta">
-        <span>{{ project.platform }}</span>
-        <span>{{ project.difficulty }}</span>
+      <div class="project-image">
+        <img src="{{ project.image | relative_url }}" alt="{{ project.title }}">
       </div>
 
-      <h3>{{ project.title }}</h3>
+      <div class="project-content">
 
-      <p>{{ project.description }}</p>
+        <div class="writeup-meta">
+          <span>{{ project.platform }}</span>
+          <span>{{ project.difficulty }}</span>
+        </div>
 
-      <div class="writeup-footer">
-        <span>{{ project.category }}</span>
-        <span>Read project →</span>
+        <h2>{{ project.title }}</h2>
+
+        <p>{{ project.description }}</p>
+
+        <!-- <div class="project-date">
+          {{ project.project_date | date: "%B %Y" }}
+        </div> -->
+
       </div>
 
-    </a>
+    </div>
 
   {% endfor %}
 

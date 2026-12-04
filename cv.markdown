@@ -18,28 +18,24 @@ permalink: /cv/
     <h2>What makes me different from other candidates?</h2>
     <p>
       I'm driven by my passions, by what brings me joy, not by the outcome. <br>
-      Im curious by nature, inspired to learn, driven to guide others. <br>
+      I'm curious by nature, inspired to learn, driven to guide others. <br>
       I learn and adapt quickly, because when my passions meets purpose, that is where I thrive.
     </p>
     <h2>About Me</h2>
     <p>
-      Completed Bachelor of IT, majoring in Computer Science, currently
-      undertaking a Certificate IV in Cyber Security. My passion is within
-      technical cyber security, currently focusing on web/AI penetration
-      testing and agentic AI infrastructure.
+      I'm passionate about all things cybersecurity.
+      I value building genuine connections and creating spaces where people can learn from one another, share knowledge and grow together.
+      I believe following my passion is an avenue to uplifting and co-creating with others around me.
+      My life goal is to lead with purpose, foster a sense of belonging and build a community where everyone feels accepted, supported and empowered to become the best version of themselves.
     </p>
     <p>
-      Current further personal development via TryHackMe Jr Pen Tester
-      and AI Security modules, and Cisco Networking Academy. Actively
-      engaged with the cyber security community, volunteering at Cyber
-      In Motion and attending AISA events.
+      I spent my formative years building upon myself, focusing on self-improvment, establishing a strong personal foundation in which to build upon. I've discovered my soul values and aligned my them with my passions. I'm passionate about technology, personal privacy aswell as physical and mental health.
     </p>
     <p>
-      Hobbies include puzzle/strategy games, discussing
-      psychology/philosophy and listening to technical cyber conferences.
-      Skilled at preparing and organising deliverables and working in a
-      team environment. I am a fast thinker and highly driven to engage
-      and learn with all things cyber, simply because it brings me joy.
+      I spend my free time studying (web/AI pentesting and  agentic AI infrastructure), networking/socialising and working on hobby projects like my portfolio    website.
+    </p>
+    <p>
+      I find myself taking leadership roles and enjoy being able to solve tasks and mediate problems while working in a group. Learning other peoples persepectives in invaluable to me as it leads to self introspection and helps build understanding from different perspectives. 
     </p>
   </section>
 
@@ -65,7 +61,7 @@ permalink: /cv/
         <h3>Industry Engagement</h3>
         <span>2026 – Present</span>
       </div>
-      <p>BCSM and AISA cyber security meetups</p>
+      <p>BCSM | AISA | CSCoT events</p>
     </div>
 
     <div class="cv-item">
@@ -119,17 +115,22 @@ permalink: /cv/
   </section>
 
   <section class="cv-section">
-    <h2>Technical Skills</h2>
-
+    <h2>Soft Skills</h2>
     <div class="cv-skill-group">
-      <h3>Networking</h3>
       <div class="skill-tags">
-        <span>TCP/IP</span>
-        <span>DNS</span>
-        <span>Network Configuration</span>
-        <span>Troubleshooting</span>
+        <span>Communication</span>
+        <span>Problem Solving</span>
+        <span>Adaptability </span>
+        <span>Fast Learner </span>
+        <span>Emotional intelligence</span>
+        <span>Leadership</span>
+        <span>Initiative</span>
       </div>
     </div>
+  </section>
+
+  <section class="cv-section">
+    <h2>Technical Skills</h2>
 
     <div class="cv-skill-group">
       <h3>Cyber Security</h3>
@@ -138,12 +139,12 @@ permalink: /cv/
         <span>Penetration Testing Concepts</span>
         <span>Legislation</span>
         <span>Procedures & Policies</span>
-        <span>Organisational Practices</span>
+        <span>Networking</span>
       </div>
     </div>
 
     <div class="cv-skill-group">
-      <h3>WebAPP Penetration Testing</h3>
+      <h3>Penetration Testing</h3>
       <div class="skill-tags">
         <span>Burpsuite</span>
         <span>Metasploit</span>
@@ -163,23 +164,11 @@ permalink: /cv/
         <span>Python</span>
         <span>Bash / Shell</span>
         <span>SQL</span>
-        <span>C</span>
-        <span>C++</span>
-        <span>C#</span>
         <span>JavaScript</span>
       </div>
     </div>
-
-    <div class="cv-skill-group">
-      <h3>Professional & Social Skills</h3>
-      <div class="skill-tags">
-        <span>Team Leadership</span>
-        <span>Communication</span>
-        <span>Adaptability</span>
-        <span>Willingness to Learn</span>
-      </div>
-    </div>
   </section>
+
 
   <section class="cv-section">
     <h2>Work Experience</h2>
@@ -194,7 +183,7 @@ permalink: /cv/
 
     <div class="cv-item">
       <div class="cv-item-heading">
-        <h3>All Rounder</h3>
+        <h3>All Rounder Team Leader</h3>
         <span>2016 – 2020</span>
       </div>
       <p>Sushi Train, Queensland</p>
@@ -204,8 +193,7 @@ permalink: /cv/
   <section class="cv-section">
     <h2>References</h2>
     <p>
-      Please view my Resume/CV pdf document<br>
-      Contact me on linked in otherwise (Link is bottom right of footer)
+      Contact me on linked for References: <b><a href="https://linkedin.com/in/shaun-mccasker-5a352a430" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/shaun-mccasker-5a352a430/</a></b>
     </p> 
 
   </section>

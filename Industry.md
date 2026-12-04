@@ -7,6 +7,21 @@ permalink: /industry-engagement/
 <div class="about-timeline">
 
   <div class="timeline-item">
+    <div class="timeline-date">DEC 03 2026</div>
+    <div class="timeline-content">
+      <div class="timeline-card-body">
+        <img class="timeline-image"
+             src="{{ '/assets/img/cscot.png' | relative_url }}"
+             alt="cscot">
+        <div class="timeline-details">
+          <div class="timeline-location">📍 Brisbane, QLD</div>
+          <h3>Cyber Security Champions of Tomorrow - Beyond The Firewall</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="timeline-item">
     <div class="timeline-date">NOV 28 2026</div>
     <div class="timeline-content">
       <div class="timeline-card-body">
@@ -15,7 +30,7 @@ permalink: /industry-engagement/
              alt="Cyber In Motion">
         <div class="timeline-details">
           <div class="timeline-location">📍 Brisbane, QLD</div>
-          <h3>Cyber In Motion End Games Volunteer</h3>
+          <h3>Cyber In Motion - End Games Volunteer</h3>
         </div>
       </div>
     </div>
@@ -60,7 +75,7 @@ permalink: /industry-engagement/
              alt="Cyber In Motion">
         <div class="timeline-details">
           <div class="timeline-location">📍 Online</div>
-          <h3>Cyber In Motion CTF Workshop</h3>
+          <h3>Cyber In Motion - CTF Workshop</h3>
           <p>Completed https://tryhackme.com/room/anonymous</p>
         </div>
       </div>
@@ -91,7 +106,7 @@ permalink: /industry-engagement/
              alt="Cyber In Motion">
         <div class="timeline-details">
           <div class="timeline-location">📍 Online</div>
-          <h3>Cyber In Motion CTF Workshop</h3>
+          <h3>Cyber In Motion - CTF Workshop</h3>
           <p>Completed https://tryhackme.com/room/relevant</p>
         </div>
       </div>
@@ -122,7 +137,7 @@ permalink: /industry-engagement/
              alt="Cyber In Motion">
         <div class="timeline-details">
           <div class="timeline-location">📍 Online</div>
-          <h3>Cyber In Motion CTF Workshop</h3>
+          <h3>Cyber In Motion - CTF Workshop</h3>
           <p>
             Completed https://tryhackme.com/room/crackthehash
             AND https://tryhackme.com/room/c4ptur3th3fl4g
@@ -141,7 +156,7 @@ permalink: /industry-engagement/
              alt="PECAN+">
         <div class="timeline-details">
           <div class="timeline-location">📍 TAFE Southbank, Brisbane, QLD</div>
-          <h3>PECAN+ 2026 CTF Volunteer</h3>
+          <h3>PECAN+ 2026 - CTF Volunteer</h3>
         </div>
       </div>
     </div>
@@ -156,7 +171,7 @@ permalink: /industry-engagement/
              alt="Cyber In Motion Winter Games">
         <div class="timeline-details">
           <div class="timeline-location">📍 TAFE Southbank, Brisbane, QLD</div>
-          <h3>Cyber In Motion Winter Games Volunteer</h3>
+          <h3>Cyber In Motion - Winter Games Volunteer</h3>
         </div>
       </div>
     </div>

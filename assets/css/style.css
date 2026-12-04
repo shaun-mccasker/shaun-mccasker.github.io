@@ -1381,3 +1381,120 @@ main.container {
   }
 }
 
+
+/* =========================
+   ALTERNATING PROJECT LAYOUT
+========================= */
+
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  margin-top: 35px;
+}
+
+.project-row {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.2s ease;
+}
+
+.project-row:hover {
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+
+/* Reverse every second project */
+
+.project-row.image-right {
+  flex-direction: row-reverse;
+}
+
+/* Image */
+
+.project-image {
+  flex: 1;
+  min-width: 0;
+  height: 260px;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Text content */
+
+.project-content {
+  flex: 1;
+  padding: 25px 30px;
+  min-width: 0;
+}
+
+.project-content h2 {
+  color: var(--text);
+  font-size: 24px;
+  margin: 15px 0 10px;
+}
+
+.project-content p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.project-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+  font-size: 12px;
+}
+
+.project-details span {
+  color: var(--muted);
+}
+
+.project-details a {
+  color: var(--accent);
+}
+
+.project-details a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+  .project-row,
+  .project-row.image-right {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .project-image {
+    width: 100%;
+    height: 210px;
+    flex: none;
+  }
+
+  .project-content {
+    width: 100%;
+    padding: 22px;
+  }
+
+  .project-content h2 {
+    font-size: 21px;
+  }
+
+}
+

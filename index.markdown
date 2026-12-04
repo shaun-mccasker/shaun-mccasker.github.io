@@ -3,10 +3,11 @@ layout: page
 ---
 <div class="home-title">
     <h1>Welcome</h1>
-    <p>Hi I'm Shaun, I'm passionate about all things cybersecurity.  </p>
-    <p>Currently focusing my study towards <strong>Penetration Testing and AI Security.</strong></p>
-    <p>Actively Participating and Volunteering in CTFs</p>
-    <p>AISA Member, QUT Alumni, TAFE Student</p>
+    <p>Hi, I'm Shaun! I'm passionate about all things cybersecurity. </p>
+    <p>I value building genuine connections and creating spaces where people can learn from one another, share knowledge and grow together.  </p>
+    <p>I beleive following my passion is an avenue to uplifting and co-creating with others around me.</p>
+    <p>My life goal is to lead with purpose, foster a sense of belonging and build a community where everyone feels accepted, supported and empowered to become the best version of themselves.</p>
+
 </div>
 <div class="home-links">
   <a href="/cv/" class="home-link">
@@ -30,7 +31,7 @@ layout: page
   <a href="/projects/" class="home-link">
     <span>04 / projects</span>
     <h3>Personal Projects→</h3>
-    <p>Collection of Personal Projects</p>
+    <p>Collection of Personal Projects from technical to art</p>
   </a>
 </div>
 
