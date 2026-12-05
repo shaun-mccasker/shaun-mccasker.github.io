@@ -6,6 +6,21 @@ permalink: /industry-engagement/
 
 <div class="about-timeline">
 
+   <div class="timeline-item">
+    <div class="timeline-date">DEC 05 2026</div>
+    <div class="timeline-content">
+      <div class="timeline-card-body">
+        <img class="timeline-image"
+             src="{{ '/assets/img/si.png' | relative_url }}"
+             alt="si">
+        <div class="timeline-details">
+          <div class="timeline-location">📍 Online</div>
+          <h3>National Student Cyber Skills Cup 2026 - Placed 51/154</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="timeline-item">
     <div class="timeline-date">DEC 03 2026</div>
     <div class="timeline-content">
