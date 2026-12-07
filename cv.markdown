@@ -26,6 +26,8 @@ permalink: /cv/
       I'm passionate about all things cybersecurity.
       I value building genuine connections and creating spaces where people can learn from one another, share knowledge and grow together.
       I believe following my passion is an avenue to uplifting and co-creating with others around me.
+    </p>
+    <p>
       My life goal is to lead with purpose, foster a sense of belonging and build a community where everyone feels accepted, supported and empowered to become the best version of themselves.
     </p>
     <p>
@@ -35,7 +37,7 @@ permalink: /cv/
       I spend my free time studying (web/AI pentesting and  agentic AI infrastructure), networking/socialising and working on hobby projects like my portfolio    website.
     </p>
     <p>
-      I find myself taking leadership roles and enjoy being able to solve tasks and mediate problems while working in a group. Learning other peoples persepectives in invaluable to me as it leads to self introspection and helps build understanding from different perspectives. 
+      I find myself taking leadership roles and enjoy being able to solve tasks and mediate problems while working in a group.  
     </p>
   </section>
 
@@ -51,17 +53,18 @@ permalink: /cv/
 
     <div class="cv-item">
       <div class="cv-item-heading">
-        <h3>TryHackMe, PicoCTF and Cyber In Motion CTF's</h3>
-        <span>2026 – Present</span>
-      </div>
-    </div>
-
-    <div class="cv-item">
-      <div class="cv-item-heading">
         <h3>Industry Engagement</h3>
         <span>2026 – Present</span>
       </div>
       <p>BCSM | AISA | CSCoT events</p>
+    </div>
+
+    <div class="cv-item">
+      <div class="cv-item-heading">
+        <h3>CTFs</h3>
+        <span>2026 – Present</span>
+      </div>
+      <p>National Students Cyber Skills Cup | CIM CTF workshops | AISA/F5 CTF | THM CTF | Pico CTF</p>
     </div>
 
     <div class="cv-item">
@@ -118,12 +121,12 @@ permalink: /cv/
     <h2>Soft Skills</h2>
     <div class="cv-skill-group">
       <div class="skill-tags">
-        <span>Communication</span>
-        <span>Problem Solving</span>
-        <span>Adaptability </span>
-        <span>Fast Learner </span>
-        <span>Emotional intelligence</span>
         <span>Leadership</span>
+        <span>Problem Solving</span>
+        <span>Curiosity </span>
+        <span>Communication </span>
+        <span>Emotional intelligence</span>
+        <span>Adaptability</span>
         <span>Initiative</span>
       </div>
     </div>
